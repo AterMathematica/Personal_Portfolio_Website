@@ -15,11 +15,11 @@ This repository contains the source code for my personal portfolio website, buil
 Any feedback and suggestions to further the accessibility of this project are welcome.
 
 ## Pages
-### 1. Personal Overview
-This page introduces who I am and my love for learning. It details my educational journey, starting from middle school and progressing through high school and college.
-
-### 2. Featured Projects
+### 1. Featured Projects
 This page showcases my most notable projects, including school assignments, personal undertakings, and significant achievements. Each project includes a description, some kind of media (images, embedded content, screenshots/recordings, etc.), and links or repositories where applicable.
+
+### 2. Personal Overview
+This page introduces who I am and my love for learning. It details my educational journey, starting from middle school and progressing through high school and college.
 
 ### 3. Class History
 This page provides a comprehensive list of the classes I've taken. The first section is organized by semester - users can navigate through semesters using a dropdown menu to display the classes taken that semester. The second section is organized by topic. 
