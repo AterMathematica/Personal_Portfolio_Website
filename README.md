@@ -26,9 +26,6 @@ This page provides a comprehensive list of the classes I've taken. The first sec
 
 In each section, specific computer science classes are underlined. Hovering over these class names (or clicking on mobile) will display a list of the main languages and technologies used during that class.
 
-### 4. Special Interests
-This page focuses on personal interests outside of academics, including hobbies, volunteer projects, and personal creations. This page highlights these special interests, including reptile care, fiber arts, projects made for at-home use, and various other creative endeavors.
-
 ## Technologies
 - [Foundation 6 (HTML & CSS framework)](https://get.foundation/sites/docs/)
   - Foundation Building Blocks (Modified: custom styling, updated for Foundation 6):
